@@ -1,0 +1,35 @@
+﻿using InventorySalesSystem.DTOs;
+using InventorySalesSystem.Services;
+using Microsoft.AspNetCore.Mvc;
+
+namespace InventorySalesSystem.Controllers
+{
+    [ApiController]
+    [Route("api/[controller]")]
+    public class AuthController : ControllerBase
+    {
+        private readonly IAuthService _service;
+
+        public AuthController(IAuthService service)
+        {
+            _service = service;
+        }
+
+        //URl : POST/api/auth/register
+        [HttpPost("register")]
+        public async Task<IActionResult> Register([FromBody]RegisterShopDto dto)
+        {
+            var result = await _service.Register(dto);
+            return Ok(result);
+        }
+
+        //URl : POST/api/auth/login
+        [HttpPost("login")]
+        public async Task<IActionResult> Login(LoginDto dto)
+        {
+            var result = await _service.Login(dto);
+            return Ok(result);
+        }
+
+    }
+}

@@ -1,0 +1,238 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C9777B81-B8C2-41C5-8E6A-6D27B5DE9383}|InventorySalesSystem.csproj|c:\\users\\sarth\\onedrive\\desktop\\final project\\inventorysalessystem\\repositories\\analyticsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9777B81-B8C2-41C5-8E6A-6D27B5DE9383}|InventorySalesSystem.csproj|solutionrelative:repositories\\analyticsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9777B81-B8C2-41C5-8E6A-6D27B5DE9383}|InventorySalesSystem.csproj|c:\\users\\sarth\\onedrive\\desktop\\final project\\inventorysalessystem\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9777B81-B8C2-41C5-8E6A-6D27B5DE9383}|InventorySalesSystem.csproj|solutionrelative:repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9777B81-B8C2-41C5-8E6A-6D27B5DE9383}|InventorySalesSystem.csproj|c:\\users\\sarth\\onedrive\\desktop\\final project\\inventorysalessystem\\repositories\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9777B81-B8C2-41C5-8E6A-6D27B5DE9383}|InventorySalesSystem.csproj|solutionrelative:repositories\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9777B81-B8C2-41C5-8E6A-6D27B5DE9383}|InventorySalesSystem.csproj|c:\\users\\sarth\\onedrive\\desktop\\final project\\inventorysalessystem\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9777B81-B8C2-41C5-8E6A-6D27B5DE9383}|InventorySalesSystem.csproj|solutionrelative:services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9777B81-B8C2-41C5-8E6A-6D27B5DE9383}|InventorySalesSystem.csproj|c:\\users\\sarth\\onedrive\\desktop\\final project\\inventorysalessystem\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9777B81-B8C2-41C5-8E6A-6D27B5DE9383}|InventorySalesSystem.csproj|solutionrelative:services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9777B81-B8C2-41C5-8E6A-6D27B5DE9383}|InventorySalesSystem.csproj|c:\\users\\sarth\\onedrive\\desktop\\final project\\inventorysalessystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C9777B81-B8C2-41C5-8E6A-6D27B5DE9383}|InventorySalesSystem.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9777B81-B8C2-41C5-8E6A-6D27B5DE9383}|InventorySalesSystem.csproj|c:\\users\\sarth\\onedrive\\desktop\\final project\\inventorysalessystem\\stored_procedure\\getsaledetails.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{C9777B81-B8C2-41C5-8E6A-6D27B5DE9383}|InventorySalesSystem.csproj|solutionrelative:stored_procedure\\getsaledetails.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9777B81-B8C2-41C5-8E6A-6D27B5DE9383}|InventorySalesSystem.csproj|c:\\users\\sarth\\onedrive\\desktop\\final project\\inventorysalessystem\\stored_procedure\\categoryperformance.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{C9777B81-B8C2-41C5-8E6A-6D27B5DE9383}|InventorySalesSystem.csproj|solutionrelative:stored_procedure\\categoryperformance.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9777B81-B8C2-41C5-8E6A-6D27B5DE9383}|InventorySalesSystem.csproj|c:\\users\\sarth\\onedrive\\desktop\\final project\\inventorysalessystem\\stored_procedure\\dailysales.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{C9777B81-B8C2-41C5-8E6A-6D27B5DE9383}|InventorySalesSystem.csproj|solutionrelative:stored_procedure\\dailysales.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9777B81-B8C2-41C5-8E6A-6D27B5DE9383}|InventorySalesSystem.csproj|c:\\users\\sarth\\onedrive\\desktop\\final project\\inventorysalessystem\\stored_procedure\\profitanalysis.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{C9777B81-B8C2-41C5-8E6A-6D27B5DE9383}|InventorySalesSystem.csproj|solutionrelative:stored_procedure\\profitanalysis.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9777B81-B8C2-41C5-8E6A-6D27B5DE9383}|InventorySalesSystem.csproj|c:\\users\\sarth\\onedrive\\desktop\\final project\\inventorysalessystem\\stored_procedure\\quarterlysale.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{C9777B81-B8C2-41C5-8E6A-6D27B5DE9383}|InventorySalesSystem.csproj|solutionrelative:stored_procedure\\quarterlysale.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9777B81-B8C2-41C5-8E6A-6D27B5DE9383}|InventorySalesSystem.csproj|c:\\users\\sarth\\onedrive\\desktop\\final project\\inventorysalessystem\\stored_procedure\\topproducts.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{C9777B81-B8C2-41C5-8E6A-6D27B5DE9383}|InventorySalesSystem.csproj|solutionrelative:stored_procedure\\topproducts.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9777B81-B8C2-41C5-8E6A-6D27B5DE9383}|InventorySalesSystem.csproj|c:\\users\\sarth\\onedrive\\desktop\\final project\\inventorysalessystem\\stored_procedure\\weeklysales.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{C9777B81-B8C2-41C5-8E6A-6D27B5DE9383}|InventorySalesSystem.csproj|solutionrelative:stored_procedure\\weeklysales.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9777B81-B8C2-41C5-8E6A-6D27B5DE9383}|InventorySalesSystem.csproj|c:\\users\\sarth\\onedrive\\desktop\\final project\\inventorysalessystem\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9777B81-B8C2-41C5-8E6A-6D27B5DE9383}|InventorySalesSystem.csproj|solutionrelative:controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\Repositories\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\CategoryRepository.cs",
+              "ToolTip": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\Repositories\\CategoryRepository.cs",
+              "RelativeToolTip": "Repositories\\CategoryRepository.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:04:46.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\Repositories\\AuthRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\AuthRepository.cs",
+              "ToolTip": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\Repositories\\AuthRepository.cs",
+              "RelativeToolTip": "Repositories\\AuthRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:04:34.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AnalyticsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\Repositories\\AnalyticsRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\AnalyticsRepository.cs",
+              "ToolTip": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\Repositories\\AnalyticsRepository.cs",
+              "RelativeToolTip": "Repositories\\AnalyticsRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABsAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:04:28.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\Services\\IEmailService.cs",
+              "RelativeDocumentMoniker": "Services\\IEmailService.cs",
+              "ToolTip": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\Services\\IEmailService.cs",
+              "RelativeToolTip": "Services\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T07:40:50.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Services\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\Services\\CategoryService.cs",
+              "RelativeToolTip": "Services\\CategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T08:09:28.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-27T08:03:05.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DailySales.sql",
+              "DocumentMoniker": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\Stored_Procedure\\DailySales.sql",
+              "RelativeDocumentMoniker": "Stored_Procedure\\DailySales.sql",
+              "ToolTip": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\Stored_Procedure\\DailySales.sql",
+              "RelativeToolTip": "Stored_Procedure\\DailySales.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-27T07:42:09.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetSaleDetails.sql",
+              "DocumentMoniker": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\Stored_Procedure\\GetSaleDetails.sql",
+              "RelativeDocumentMoniker": "Stored_Procedure\\GetSaleDetails.sql",
+              "ToolTip": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\Stored_Procedure\\GetSaleDetails.sql",
+              "RelativeToolTip": "Stored_Procedure\\GetSaleDetails.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-27T07:42:06.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProfitAnalysis.sql",
+              "DocumentMoniker": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\Stored_Procedure\\ProfitAnalysis.sql",
+              "RelativeDocumentMoniker": "Stored_Procedure\\ProfitAnalysis.sql",
+              "ToolTip": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\Stored_Procedure\\ProfitAnalysis.sql",
+              "RelativeToolTip": "Stored_Procedure\\ProfitAnalysis.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-27T07:42:01.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "QuarterlySale.sql",
+              "DocumentMoniker": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\Stored_Procedure\\QuarterlySale.sql",
+              "RelativeDocumentMoniker": "Stored_Procedure\\QuarterlySale.sql",
+              "ToolTip": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\Stored_Procedure\\QuarterlySale.sql",
+              "RelativeToolTip": "Stored_Procedure\\QuarterlySale.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-27T07:41:54.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TopProducts.sql",
+              "DocumentMoniker": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\Stored_Procedure\\TopProducts.sql",
+              "RelativeDocumentMoniker": "Stored_Procedure\\TopProducts.sql",
+              "ToolTip": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\Stored_Procedure\\TopProducts.sql",
+              "RelativeToolTip": "Stored_Procedure\\TopProducts.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-27T07:41:44.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "WeeklySales.sql",
+              "DocumentMoniker": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\Stored_Procedure\\WeeklySales.sql",
+              "RelativeDocumentMoniker": "Stored_Procedure\\WeeklySales.sql",
+              "ToolTip": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\Stored_Procedure\\WeeklySales.sql",
+              "RelativeToolTip": "Stored_Procedure\\WeeklySales.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-27T07:41:32.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CategoryPerformance.sql",
+              "DocumentMoniker": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\Stored_Procedure\\CategoryPerformance.sql",
+              "RelativeDocumentMoniker": "Stored_Procedure\\CategoryPerformance.sql",
+              "ToolTip": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\Stored_Procedure\\CategoryPerformance.sql",
+              "RelativeToolTip": "Stored_Procedure\\CategoryPerformance.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-27T07:41:22.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TestController.cs",
+              "DocumentMoniker": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\Controllers\\TestController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TestController.cs",
+              "ToolTip": "C:\\Users\\sarth\\OneDrive\\Desktop\\Final Project\\InventorySalesSystem\\Controllers\\TestController.cs",
+              "RelativeToolTip": "Controllers\\TestController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T07:40:46.059Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
